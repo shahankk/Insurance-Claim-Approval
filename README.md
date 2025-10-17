@@ -1,2 +1,3 @@
 # Insurance-Claim-Approval
-This project uses Machine Learning to predict whether an insurance claim should be approved or not based on key factors such as customer details, policy type, claim amount, and fraud risk. It helps insurance companies automate claim validation and decision-making through data-driven insights.
+This project predicts whether an insurance claim will be approved using Machine Learning models. It analyzes factors like customer details, policy type, claim amount, documentation, and fraud risk to deliver transparent, data-driven claim decisions.
+Built with Python and deployed as an interactive Streamlit web app, it helps automate the insurance approval process, improve accuracy, and reduce manual effort.
